@@ -29,5 +29,5 @@ jobs:
     - name: Install dependencies
       run: pip install pytest
 
-    - name: Run tests with pytest
-      run: pytest test_1.py -v
+     - name: Run tests with pytest
+        run: pytest -v
